@@ -1,5 +1,7 @@
 # Pulso — Metrônomo para guitarristas
 
+**Site no GitHub Pages:** [Abrir Pulso](https://leoportogtr86.github.io/pulso-guitarra/)
+
 Seu espaço de prática: metrônomo preciso, feedback visual e treino progressivo.
 
 [Visitar o site publicado](https://pulso-guitarra.leoporto.chatgpt.site)
